@@ -1,0 +1,39 @@
+# .gitignore
+
+# Gradle
+.gradle/
+build/
+**/build/
+!src/**/build/
+
+# Android/Kotlin
+.idea/
+*.iml
+local.properties
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# iOS
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Firebase (Segurança)
+google-services.json
+GoogleService-Info.plist
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+.project
+.settings/
+
+# KMP/Compose Multiplatform
+.temp/
+*.log
